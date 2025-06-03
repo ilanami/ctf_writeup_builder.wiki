@@ -1,79 +1,79 @@
 # <img src="https://raw.githubusercontent.com/ilanami/ctf_writeup_builder/master/docs/logo.png" alt="CTF Write-up Builder Logo" width="50" /> CTF Write-up Builder Wiki
 
-**🌍 Language:** [[Español](https://claude.ai/chat/Home)](Home) | [[English](https://claude.ai/chat/Home-EN)](Home-EN)
+**🌍 Idioma:** [Español](Home) | [English](Home-EN)
 
 ---
 
-Welcome to the official documentation of **CTF Write-up Builder**! 
+¡Bienvenido a la documentación oficial de **CTF Write-up Builder**! 
 
-A modern and private application for creating, organizing and exporting CTF write-ups with AI assistance, designed by and for the cybersecurity community.
+Una aplicación moderna y privada para crear, organizar y exportar write-ups de CTF con asistencia de IA, diseñada por y para la comunidad de ciberseguridad.
 
-## 🚀 Quick Start
+## 🚀 Inicio Rápido
 
-- **[[Installation & Setup](https://claude.ai/chat/Installation-EN)](Installation-EN)**
-- **[[Basic Usage Guide](https://claude.ai/chat/Getting-Started-EN)](Getting-Started-EN)**
-- **[[AI API Configuration](https://claude.ai/chat/AI-Configuration-EN)](AI-Configuration-EN)**
+- **[Instalación y Configuración](Installation)**
+- **[Guía de Uso Básico](Getting-Started)**
+- **[Configuración de API de IA](AI-Configuration)**
 
-## 📖 Complete Documentation
+## 📖 Documentación Completa
 
-### Main Features
-- **[[AI Features](https://claude.ai/chat/AI-Features-EN)](AI-Features-EN)** - Integration with Google Gemini and OpenAI via proxy
-- **[[TipTap Editor](https://claude.ai/chat/TipTap-Editor-EN)](TipTap-Editor-EN)** - Advanced and extensible WYSIWYG editor
-- **[[Screenshot Management](https://claude.ai/chat/Screenshot-Management-EN)](Screenshot-Management-EN)** - Image capture and organization
-- **[[CTF Templates](https://claude.ai/chat/CTF-Templates-EN)](CTF-Templates-EN)** - Predefined templates for different types
-- **[[Export System](https://claude.ai/chat/Export-System-EN)](Export-System-EN)** - PDF with themes, Markdown and JSON
-- **[[Drag & Drop Interface](https://claude.ai/chat/Drag-Drop-Interface-EN)](Drag-Drop-Interface-EN)** - Intuitive section reorganization
+### Características Principales
+- **[Funcionalidades de IA](AI-Features)** - Integración con Google Gemini y OpenAI vía proxy
+- **[Editor TipTap](TipTap-Editor)** - Editor WYSIWYG avanzado y extensible
+- **[Gestión de Screenshots](Screenshot-Management)** - Captura y organización de imágenes
+- **[Plantillas de CTF](CTF-Templates)** - Plantillas predefinidas para diferentes tipos
+- **[Sistema de Exportación](Export-System)** - PDF con temas, Markdown y JSON
+- **[Drag & Drop](Drag-Drop-Interface)** - Reorganización intuitiva de secciones
 
-### User Guides
-- **[[Create Your First Write-up](https://claude.ai/chat/First-Writeup-EN)](First-Writeup-EN)**
-- **[[TipTap Editor](https://claude.ai/chat/TipTap-Editor-EN)](TipTap-Editor-EN)** - WYSIWYG editor usage
-- **[[Section Management](https://claude.ai/chat/Section-Management-EN)](Section-Management-EN)**
-- **[[Drag & Drop Guide](https://claude.ai/chat/Drag-Drop-Guide-EN)](Drag-Drop-Guide-EN)** - Reorganize sections
-- **[[Tag System](https://claude.ai/chat/Tag-System-EN)](Tag-System-EN)**
-- **[[Best Practices](https://claude.ai/chat/Best-Practices-EN)](Best-Practices-EN)**
+### Guías de Usuario
+- **[Crear tu Primer Write-up](First-Writeup)**
+- **[Editor TipTap](TipTap-Editor)** - Uso del editor WYSIWYG
+- **[Gestión de Secciones](Section-Management)**
+- **[Drag & Drop](Drag-Drop-Guide)** - Reorganizar secciones
+- **[Uso de Etiquetas](Tag-System)**
+- **[Mejores Prácticas](Best-Practices)**
 
-### Advanced Configuration
-- **[[Security Settings](https://claude.ai/chat/Security-Settings-EN)](Security-Settings-EN)**
-- **[[UI Customization](https://claude.ai/chat/UI-Customization-EN)](UI-Customization-EN)**
-- **[[Language Settings](https://claude.ai/chat/Language-Settings-EN)](Language-Settings-EN)**
-- **[[Backup & Restore](https://claude.ai/chat/Backup-Restore-EN)](Backup-Restore-EN)**
+### Configuración Avanzada
+- **[Configuración de Seguridad](Security-Settings)**
+- **[Personalización de Interfaz](UI-Customization)**
+- **[Configuración de Idioma](Language-Settings)**
+- **[Backup y Restauración](Backup-Restore)**
 
-## 🛠️ For Developers
+## 🛠️ Para Desarrolladores
 
-- **[[Project Architecture](https://claude.ai/chat/Architecture-EN)](Architecture-EN)**
-- **[[Contributing Guide](https://claude.ai/chat/Contributing-EN)](Contributing-EN)**
-- **[[API & Data Structure](https://claude.ai/chat/API-Reference-EN)](API-Reference-EN)**
-- **[[Local Development](https://claude.ai/chat/Development-Setup-EN)](Development-Setup-EN)**
+- **[Arquitectura del Proyecto](Architecture)**
+- **[Guía de Contribución](Contributing)**
+- **[API y Estructura de Datos](API-Reference)**
+- **[Desarrollo Local](Development-Setup)**
 
-## 🔒 Security & Privacy
+## 🔒 Seguridad y Privacidad
 
-- **[[Security Model](https://claude.ai/chat/Security-Model-EN)](Security-Model-EN)**
-- **[[Data Privacy](https://claude.ai/chat/Data-Privacy-EN)](Data-Privacy-EN)**
-- **[[Security Audit](https://claude.ai/chat/Security-Audit-EN)](Security-Audit-EN)**
+- **[Modelo de Seguridad](Security-Model)**
+- **[Privacidad de Datos](Data-Privacy)**
+- **[Auditoría de Seguridad](Security-Audit)**
 
-## 🌍 Internationalization
+## 🌍 Internacionalización
 
-- **[[Supported Languages](https://claude.ai/chat/Supported-Languages-EN)](Supported-Languages-EN)**
-- **[[Contributing Translations](https://claude.ai/chat/Translation-Guide-EN)](Translation-Guide-EN)**
+- **[Idiomas Soportados](Supported-Languages)**
+- **[Contribuir con Traducciones](Translation-Guide)**
 
-## ❓ Support
+## ❓ Soporte
 
-- **[[Frequently Asked Questions](https://claude.ai/chat/FAQ-EN)](FAQ-EN)**
-- **[[Troubleshooting](https://claude.ai/chat/Troubleshooting-EN)](Troubleshooting-EN)**
-- **[[Bug Reports](https://claude.ai/chat/Bug-Reports-EN)](Bug-Reports-EN)**
-- **[[Feature Requests](https://claude.ai/chat/Feature-Requests-EN)](Feature-Requests-EN)**
+- **[Preguntas Frecuentes](FAQ)**
+- **[Solución de Problemas](Troubleshooting)**
+- **[Reportar Bugs](Bug-Reports)**
+- **[Solicitar Funcionalidades](Feature-Requests)**
 
-## 📊 Project Information
+## 📊 Información del Proyecto
 
-- **🏠 Application:** [[ctf-writeup-builder.vercel.app](https://ctf-writeup-builder.vercel.app/)](https://ctf-writeup-builder.vercel.app/)
-- **📁 Repository:** [[github.com/ilanami/ctf_writeup_builder](https://github.com/ilanami/ctf_writeup_builder)](https://github.com/ilanami/ctf_writeup_builder)
-- **📧 Contact:** writeup_builder@proton.me
-- **📄 License:** MIT
-
----
-
-> **💡 Tip:** If this is your first time using the application, we recommend starting with the **[[Basic Usage Guide](https://claude.ai/chat/Getting-Started-EN)](Getting-Started-EN)** to familiarize yourself with the main features.
+- **🏠 Aplicación:** [ctf-writeup-builder.vercel.app](https://ctf-writeup-builder.vercel.app/)
+- **📁 Repositorio:** [github.com/ilanami/ctf_writeup_builder](https://github.com/ilanami/ctf_writeup_builder)
+- **📧 Contacto:** writeup_builder@proton.me
+- **📄 Licencia:** MIT
 
 ---
 
-*Made with ❤️ for the CTF community*
+> **💡 Consejo:** Si es tu primera vez usando la aplicación, te recomendamos comenzar con la **[Guía de Uso Básico](Getting-Started)** para familiarizarte con las funcionalidades principales.
+
+---
+
+*Hecho con ❤️ para la comunidad CTF*
